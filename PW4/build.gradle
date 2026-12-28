@@ -1,0 +1,15 @@
+plugins {
+    id 'com.android.application'
+    id 'org.jetbrains.kotlin.android'
+    id 'org.jetbrains.kotlin.plugin.compose'
+}
+apply from: rootProject.file('android.gradle')
+android.defaultConfig {
+    applicationId "ua.kpi.geo.pw4"
+    versionCode 1
+    versionName "1.0"
+}
+dependencies {
+    implementation project(':common')
+    implementation 'org.osmdroid:osmdroid-android:6.1.20'
+}

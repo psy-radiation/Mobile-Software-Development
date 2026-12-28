@@ -1,0 +1,19 @@
+﻿Середовище;Тест;Час, с;Результат
+JVM;vmOffline;0.103;Пройдено
+JVM;repeatedImport;0.006;Пройдено
+JVM;boundaries;0.001;Пройдено
+JVM;reviewIsSeparateFromPower;0.001;Пройдено
+JVM;vmFlow;0.007;Пройдено
+JVM;balance;0.0;Пройдено
+JVM;invalidLimit;0.001;Пройдено
+JVM;sixHours;0.0;Пройдено
+JVM;rejectWholeBatch;0.001;Пройдено
+JVM;equalityIsNormal;0.0;Пройдено
+JVM;missingPump;0.001;Пройдено
+JVM;noDuplicateSeed;0.001;Пройдено
+Android 14;roomIntegration;2.306;Пройдено
+Android 14;badTemperature;2.475;Пройдено
+Android 14;navigation;2.547;Пройдено
+Android 11;roomIntegration;1.729;Пройдено
+Android 11;badTemperature;2.305;Пройдено
+Android 11;navigation;2.04;Пройдено

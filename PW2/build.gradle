@@ -1,0 +1,15 @@
+plugins {
+    id 'com.android.application'
+    id 'org.jetbrains.kotlin.android'
+    id 'org.jetbrains.kotlin.plugin.compose'
+}
+apply from: rootProject.file('android.gradle')
+android.defaultConfig {
+    applicationId "ua.kpi.geo.pw2"
+    versionCode 1
+    versionName "1.0"
+}
+dependencies {
+    implementation project(':common')
+    implementation 'androidx.navigation:navigation-compose:2.8.5'
+}
